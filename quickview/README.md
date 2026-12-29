@@ -44,6 +44,21 @@
   - 纯文本 / 代码文件按等宽排版显示
 - **命令行**：`QuickView --md <文件>` 把支持文本转换的文件转成 Markdown 输出到标准输出（图片文件没有文本内容，会报错退出）
 
+## 下载
+
+- **GitHub Releases（推荐）**：<https://github.com/champion-yang/quickview/releases/latest>
+  - v0.1.0 直接下载：<https://github.com/champion-yang/quickview/releases/download/v0.1.0/quickview.exe>
+  - SHA-256：`74e137522a353c988ff3dd7b127437871d1116b75c356ebdb324e36627e2f656`
+- 或者直接用仓库里的 `quickview/dist/quickview.exe`（与 Release 附件为同一构建产物）
+- 系统要求：Windows 10 / 11（x64），单文件、免安装、无需 WebView2 或 .NET 运行时
+
+第一次使用：
+
+```bat
+quickview.exe --install             :: 安装右键菜单“用 QuickView 快速查看”
+quickview.exe --install-autostart   :: 开机常驻，资源管理器选中文件按空格即可预览
+```
+
 ## 构建
 
 前置：Rust 工具链（rustup），无需 Visual Studio。

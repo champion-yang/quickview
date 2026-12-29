@@ -4,7 +4,17 @@
 
 - 仓库地址：<https://github.com/champion-yang/quickview>
 - 应用源码与完整说明：[`quickview/README.md`](quickview/README.md)
-- 直接运行：`quickview/dist/quickview.exe`（单文件）
+
+## 下载
+
+- **最新版本（推荐）**：[Releases](https://github.com/champion-yang/quickview/releases/latest) · **[直接下载 quickview.exe](https://github.com/champion-yang/quickview/releases/latest/download/quickview.exe)**（Windows 10/11 x64，单文件免安装，约 21.2 MB；当前为 v0.1.0）
+- 也可以直接使用仓库中的 [`quickview/dist/quickview.exe`](quickview/dist/quickview.exe)（与 Release 附件为同一构建）
+- **SHA-256（v0.1.0）**：`74e137522a353c988ff3dd7b127437871d1116b75c356ebdb324e36627e2f656`
+
+```bat
+quickview.exe --install             :: 安装右键菜单
+quickview.exe --install-autostart   :: 开机常驻，资源管理器选中文件按空格即可预览
+```
 
 ![QuickView - Word 预览](quickview/docs/screenshots/word.png)
 
