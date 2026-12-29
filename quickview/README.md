@@ -2,6 +2,22 @@
 
 本地、低内存的多格式文件快速查看器（Windows）。用 Rust 编写：文档解析基于 [anydoc](https://anydoc.wiki/)（Firecrawl 开源，MIT），界面基于 `eframe` / `egui` 原生绘制，不依赖浏览器内核，文件全程在本机内存中转换，不联网、不上传。
 
+- **仓库地址**：<https://github.com/champion-yang/quickview>
+- **克隆**：`git clone https://github.com/champion-yang/quickview.git`
+- **直接运行**：`quickview/dist/quickview.exe`（单文件，无需安装）
+
+## 截图
+
+| 欢迎页 | Word（保留原版式渲染） |
+| --- | --- |
+| ![欢迎页](docs/screenshots/welcome.png) | ![Word 预览](docs/screenshots/word.png) |
+| **Excel（工作表网格、列宽/边框/数字格式）** | **PowerPoint（幻灯片画布）** |
+| ![Excel 预览](docs/screenshots/excel.png) | ![PowerPoint 预览](docs/screenshots/powerpoint.png) |
+| **PDF（原始版面逐页渲染，支持中文）** | **Markdown（本地图片渲染）** |
+| ![PDF 预览](docs/screenshots/pdf.png) | ![Markdown 预览](docs/screenshots/markdown.png) |
+| **图片直接预览** | **右键菜单 / 空格预览（空间预览）** |
+| ![图片预览](docs/screenshots/image.png) | 在资源管理器选中文件按 `空格` 即弹出预览（安装 `--install-autostart` 后常驻监听） |
+
 ## 功能
 
 - **右键菜单快速查看**：资源管理器里任意文件 → 右键 → “用 QuickView 快速查看”（Windows 11 位于“显示更多选项”）。
