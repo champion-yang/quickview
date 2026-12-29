@@ -1,0 +1,6 @@
+{
+  "name": "QuickView",
+  "version": "0.1.0",
+  "features": ["fast", "low-memory", "offline"],
+  "nested": { "ok": true, "count": 3 }
+}

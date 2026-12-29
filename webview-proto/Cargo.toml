@@ -1,0 +1,9 @@
+[package]
+name = "webview_proto"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.23.1"
+winit = "0.30"
+wry = "0.58.2"

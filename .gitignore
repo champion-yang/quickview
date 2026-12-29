@@ -1,0 +1,14 @@
+# QuickView / 工作区临时产物
+.tmp/
+**/target/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# 系统 / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,25 @@
+[package]
+name = "quickview"
+version = "0.1.0"
+edition = "2024"
+description = "QuickView - 本地快速查看多种格式文档（anydoc + egui）"
+
+[dependencies]
+anydoc = "0.2.5"
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "default_fonts", "clipboard"] }
+encoding_rs = "0.8.44"
+memmap2 = "0.9.12"
+rfd = { version = "0.17", default-features = false }
+winreg = "0.56.0"
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_System_Console", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+hayro = "0.10"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "ico", "tiff"] }
+zip = { version = "9.10.1", default-features = false, features = ["deflate"] }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Com", "Win32_System_Ole", "Win32_System_Variant", "Win32_System_Threading", "Win32_System_DataExchange", "Win32_System_Memory", "Win32_Security", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging", "Win32_System_LibraryLoader"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"
